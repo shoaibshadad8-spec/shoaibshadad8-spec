@@ -21,4 +21,19 @@ Currently, I’m expanding my programming knowledge and building a strong founda
 
 ---
 
-### 💼 My Project
+### 💼 My Projects
+Here are some of my learning projects (more coming soon 👇):
+- 🌐 **Personal Portfolio Website** – My first responsive web portfolio (coming soon)
+- 🧩 **Mini JavaScript Projects** – Small apps for practicing DOM and JS logic
+- 💻 **C++ Console Programs** – Basic algorithms and exercises in C++
+
+---
+
+### 📫 How to reach me
+- GitHub: [shoaibshadad8-spec](https://github.com/shoaibshadad8-spec)
+- Email: **your.email@example.com** *(replace with your real email)*
+- LinkedIn: [Shoaib Shadad](https://www.linkedin.com/in/shoaib-shadad-39b0a1380)
+
+---
+
+⭐ **“Code. Learn. Build. Repeat.”**
